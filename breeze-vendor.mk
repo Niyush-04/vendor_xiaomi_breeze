@@ -730,7 +730,6 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     vendor.qti.diaghal-V1-ndk \
     vendor.qti.hardware.fm-V1-ndk \
-    libvmmem \
     android.hardware.secure_element@1.0-impl \
     btaudio_offload_if \
     camera.device@1.0-impl \
@@ -1053,7 +1052,6 @@ PRODUCT_PACKAGES += \
     libgnsspps \
     libgoodixhwfingerprint \
     libgpudataproducer \
-    libgralloc.qti \
     libgrpc++_unsecure_prebuilt \
     libgsl \
     libhdr10plus \
